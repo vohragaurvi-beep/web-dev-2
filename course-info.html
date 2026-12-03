@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Course Information</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #14532d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* ID selector */
+        #course-info {
+            background-color: white;
+            border: 2px solid #14532d;
+            padding: 20px;
+            margin: 25px auto;
+            max-width: 800px;
+        }
+
+        /* Class selector */
+        .course-image {
+            display: block;
+            width: 220px;
+            height: 140px;
+            object-fit: cover;
+            margin: 15px auto;
+            border: 2px solid #14532d;
+        }
+
+        .highlight {
+            color: #14532d;
+            font-weight: bold;
+        }
+
+        .label {
+            display: inline-block;
+            background-color: #dcfce7;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        a {
+            color: #14532d;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #14532d;
+            color: white;
+        }
+
+        footer {
+            background-color: #14532d;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Course Information</h1>
+    </header>
+
+    <main>
+        <section id="course-info">
+            <h2>College Name: ABC College</h2>
+
+            <img
+                class="course-image"
+                src="https://placehold.co/220x140?text=Computer+Science"
+                alt="Computer science and technology"
+                width="220"
+                height="140"
+                title="Computer Science Course"
+            >
+
+            <h3>Course Details</h3>
+
+            <p><span class="highlight">Course:</span> BCA in AI and Data Science</p>
+            <p><span class="highlight">Duration:</span> 3 Years</p>
+            <p><span class="highlight">Eligibility:</span> 10+2 or equivalent, subject to college admission rules</p>
+
+            <h3>Course Subjects</h3>
+            <ul>
+                <li>Programming in Python</li>
+                <li>Database Management Systems</li>
+                <li>Artificial Intelligence</li>
+            </ul>
+
+            <h3>Admission Steps</h3>
+            <ol>
+                <li>Visit the college website.</li>
+                <li>Fill out the admission application form.</li>
+                <li>Submit the required documents and fees.</li>
+            </ol>
+
+            <p>
+                Visit:
+                <a href="https://www.ugc.gov.in/" target="_blank">
+                    University Grants Commission Website
+                </a>
+            </p>
+
+            <h3>Semester-wise Subjects and Credits</h3>
+
+            <table>
+                <tr>
+                    <th>Semester</th>
+                    <th>Subject</th>
+                    <th>Credits</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Programming Fundamentals</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Database Management</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Artificial Intelligence</td>
+                    <td>4</td>
+                </tr>
+            </table>
+
+            <p>
+                <span class="label">Computer Applications</span>
+                <span class="label">Data Science</span>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>
