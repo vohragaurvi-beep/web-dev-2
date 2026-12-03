@@ -1,4 +1,4 @@
-let studentName = "kanishka";
+let studentName = "Gaurvi";
 let subject1 = 85;
 let subject2 = 78;
 let subject3 = 88;
