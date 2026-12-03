@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #173b67;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Inline display */
+        nav a {
+            display: inline;
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* ID selector */
+        #profile {
+            width: 320px;
+            min-height: 450px;
+            background-color: white;
+            border: 2px solid #173b67;
+            padding: 20px;
+            margin: 30px auto;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        /* Class selector */
+        .student-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #173b67;
+            object-fit: cover;
+        }
+
+        .skills {
+            text-align: left;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #173b67;
+            padding: 8px;
+            margin: 4px;
+            border-radius: 5px;
+        }
+
+        .goals {
+            text-align: left;
+        }
+
+        footer {
+            display: block;
+            background-color: #173b67;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>kanishka</h1>
+        <nav>
+            <a href="#profile">Profile</a>
+            <a href="#skills">Skills</a>
+            <a href="#goals">Career Goals</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="profile">
+            <img
+                class="student-img"
+                src="https://placehold.co/120x120"
+                alt="Student profile picture"
+                width="120"
+                height="120"
+                title="Student Profile Picture"
+            >
+
+            <h2>Student Name</h2>
+            <h3>BCA in AI and Data Science</h3>
+
+            <p>
+                I am a student interested in programming,
+                artificial intelligence, and web development.
+                I want to improve my technical skills and
+                build useful software applications.
+            </p>
+
+            <h3 id="skills">My Skills</h3>
+            <div class="skills">
+                <ul>
+                    <li>HTML and CSS</li>
+                    <li>Python Programming</li>
+                    <li>Problem Solving</li>
+                    <li>Communication</li>
+                </ul>
+            </div>
+
+            <h3 id="goals">Career Goals</h3>
+            <ol class="goals">
+                <li>Learn programming fundamentals.</li>
+                <li>Build web development projects.</li>
+                <li>Complete an internship.</li>
+                <li>Become a software developer.</li>
+            </ol>
+
+            <span class="tag">Creative</span>
+            <span class="tag">Hardworking</span>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Profile</p>
+    </footer>
+
+</body>
+</html>
